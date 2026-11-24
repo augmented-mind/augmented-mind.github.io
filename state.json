@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repo_slug": "augmented-mind/augmented-mind.github.io",
-  "last_sync_at": "2026-11-24T10:02:45Z",
+  "last_sync_at": "2026-11-24T22:33:47Z",
   "last_activity_at": "2026-11-07T02:39:57Z",
   "cursors": {
-    "issues": "2026-11-24T10:02:45Z",
-    "pulls": "2026-11-24T10:02:45Z",
-    "discussions": "2026-11-24T10:02:45Z",
-    "commits": "2026-11-24T10:02:45Z"
+    "issues": "2026-11-24T22:33:47Z",
+    "pulls": "2026-11-24T22:33:47Z",
+    "discussions": "2026-11-24T22:33:47Z",
+    "commits": "2026-11-24T22:33:47Z"
   },
-  "last_run_url": "https://github.com/augmented-mind/augmented-mind.github.io/actions/runs/45370882237",
+  "last_run_url": "https://github.com/augmented-mind/augmented-mind.github.io/actions/runs/45501979980",
   "created_at": "2026-04-28T19:59:07.002Z",
-  "updated_at": "2026-11-24T10:02:47.966Z"
+  "updated_at": "2026-11-24T22:33:52.690Z"
 }
