@@ -4,7 +4,7 @@
     "login": "app/sepo-agent-app"
   },
   "body": "@sepo-agent /implement\n\nEpisode 9 was just published to the [RSS feed](https://anchor.fm/s/10dbf5b7c/podcast/rss). Please add it to the website, using episodes 1-5 as examples (new `content/episodes/epNN.md`, guest page under `content/people/` with cross-links, and the cover saved to `quartz/static/covers/EPNN-cover.png`).\n\n**Title:** Can we Trust AI Agents? AI Autonomy and Human Control with Tianshi Li + Yanzhe Zhang | AM Podcast #9\n**Description:**\n\n```\nTianshi Li is an assistant professor at Northeastern University, where she leads the PEACH Lab. Her research combines human-computer interaction, privacy, and AI to help people maintain control over their personal information and the agents acting on their behalf.\n\nYanzhe (Steven) Zhang is a computer science PhD student at Georgia Tech and an incoming assistant professor at the University of Hong Kong. His research focuses on building AI agents and deploying them safely at scale, including work on privacy, reliability, and multi-agent collusion.\n\nOutline:\n0:00 - Introduction\n6:09 - The Moment When AI Privacy First Scares You\n9:47 - The Tension Between Privacy and Personal Assistant\n16:30 - Privacy as Control & Privacy as Trust\n19:35 - Privacy Infrastructure for Multi-Agent Systems\n23:08 - AI Agents Are Missing Informed Consent\n25:50 - Local Models\n31:18 - Recent Safety Incidents in Multi-Agent Systems\n37:01 - Can We Oversee AI Agents?\n40:35 - What Conditions Could Lead to Agent Collusion?\n46:00 - Potential Approaches of Agent Safety\n49:22 - Will the AI Agent–Native Generation Be Better or Worse at Supervising Agents?\n52:40 - Incentivizing Companies to Compete on Privacy and Safety\n57:17 - How Could Safe, Privacy-Preserving Agents Benefit Humanity?\n\nReferences:\nTianshi Li’s homepage: https://tianshili.me/\nYanzhe Zhang’s homepage: https://stevenyzzhang.github.io/website/\nAI Agents and Human Control: https://peach-research-lab.github.io/agent-human-control/\nEmergent Collusion in Long-Horizon LLM Agent Interaction: https://arxiv.org/abs/2609.24967\n\nPodcast Links:\nPodcast website: https://augmented-mind.github.io/\nApple Podcasts: https://podcasts.apple.com/us/podcast/augmented-mind-podcast/id1868102170\nSpotify: https://open.spotify.com/show/40KculkYTe2tOpqJm6TAYr?si=PU_UncsMT4mXjVNCRwoXog&nd=1&dlsi=6d9bed7a43d64085\nRSS: https://anchor.fm/s/10dbf5b7c/podcast/rss\n\nAbout the Hosts:\nThe AM Podcast is hosted by Yijia Shao, Shannon Shen, and Michael Ryan, CS PhD students at Stanford University and MIT.\n```\n\n**YouTube:** https://www.youtube.com/watch?v=-Pjr9IUsgO0\n**Spotify:** https://open.spotify.com/episode/1SPuaNo4FX6QuXaeXlXD76\n**Apple Podcasts:** https://podcasts.apple.com/us/podcast/can-we-trust-ai-agents-ai-autonomy-and-human-control/id1868102170?i=1000804470565\n**Cover Image:** https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45156119/45156119-1768982214898-0968140041ca2.jpg\n\n---\n\n_Filed automatically by the episode-ingest workflow from the podcast RSS feed._\n<!-- episode-ingest guid:f20e3ed2-471e-4472-b978-5df7561575a8 episode:9 -->\n",
-  "closedAt": null,
+  "closedAt": "2026-12-03T02:32:46Z",
   "comments": [],
   "createdAt": "2026-11-28T01:59:23Z",
   "labels": [
@@ -16,8 +16,8 @@
     }
   ],
   "number": 100,
-  "state": "OPEN",
+  "state": "CLOSED",
   "title": "Release Episode 9",
-  "updatedAt": "2026-11-28T01:59:23Z",
+  "updatedAt": "2026-12-03T02:32:47Z",
   "url": "https://github.com/augmented-mind/augmented-mind.github.io/issues/100"
 }

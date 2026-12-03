@@ -1,0 +1,78 @@
+{
+  "author": {
+    "id": "MDQ6VXNlcjE0MjA1MTY2",
+    "is_bot": false,
+    "login": "XenonMolecule",
+    "name": "Michael Ryan"
+  },
+  "baseRefName": "main",
+  "body": "Closes #100\n\n## Summary\n- `content/episodes/ep09.md`: title, date (2026-11-27, from the RSS pubDate), YouTube link, both guest bios, timestamps, and references\n- `content/people/tianshi-li.md` and `content/people/yanzhe-zhang.md`: new guest pages that link back to the episode. Key contributions come from each guest's homepage.\n- `quartz/static/covers/EP09-cover.png`: the corrected 1920×1080 thumbnail. The **Cover Image** URL in the issue is the show-wide logo again, and the current YouTube thumbnail spells the second guest as \"Yanzhe Yang\".\n- **Carousel** (`EpisodeCarousel.tsx`):\n  - **All guests shown.** EP09 is the first episode with two guests. The guest label used to show only `tags[0]`; it now joins every tag with \" & \". Every other episode and LS01 has one tag, so their cards look the same.\n  - **Optional `cardTitle`.** The full title fills both card lines, and \"Tianshi Li & Yanzhe Zhang\" (about 149px of a 268px line) sits on top of line two at every width. No line break avoids it. EP09 sets `cardTitle: \"Can We Trust AI Agents?\"`, which is the cover's first line. The episode page, browser tab, and social preview keep the full title.\n\n## Notes\n- The site title keeps the cover's capitalization (\"Can We\") and leaves out \"with Tianshi Li + Yanzhe Zhang\", matching EP05, EP06, and EP08.\n- The YouTube thumbnail still says \"Yanzhe Yang\". It needs to be replaced on YouTube separately.\n- Checked in headless Chromium and WebKit at 1400, 1000, 420, and 375px. Every card is the same height and no title overlaps its guest name. Every title ends at least 32px before the name on desktop and 17px on phones, the same as after EP08.\n- `npx prettier --check` and `tsc --noEmit` give the same results as on `main`. The existing guest pages and the carousel already had Prettier warnings, and the new guest pages follow their format.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+  "closedAt": "2026-12-03T02:32:45Z",
+  "comments": [
+    {
+      "id": "IC_kwDOQ106188AAAABtwUNRA",
+      "author": {
+        "login": "github-actions"
+      },
+      "authorAssociation": "NONE",
+      "body": "Sepo preview: https://augmented-mind-augmented-mind-pr-101-ec5226.sepo.site",
+      "createdAt": "2026-12-03T02:30:03Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/augmented-mind/augmented-mind.github.io/pull/101#issuecomment-7365528900",
+      "viewerDidAuthor": false
+    }
+  ],
+  "createdAt": "2026-12-03T02:27:50Z",
+  "files": [
+    {
+      "path": "content/episodes/ep09.md",
+      "additions": 47,
+      "deletions": 0,
+      "changeType": "ADDED"
+    },
+    {
+      "path": "content/people/tianshi-li.md",
+      "additions": 25,
+      "deletions": 0,
+      "changeType": "ADDED"
+    },
+    {
+      "path": "content/people/yanzhe-zhang.md",
+      "additions": 25,
+      "deletions": 0,
+      "changeType": "ADDED"
+    },
+    {
+      "path": "quartz/components/EpisodeCarousel.tsx",
+      "additions": 7,
+      "deletions": 3,
+      "changeType": "MODIFIED"
+    },
+    {
+      "path": "quartz/static/covers/EP09-cover.png",
+      "additions": 0,
+      "deletions": 0,
+      "changeType": "ADDED"
+    }
+  ],
+  "headRefName": "episode-9-tianshi-li-yanzhe-zhang",
+  "labels": [
+    {
+      "id": "LA_kwDOQ106188AAAACmwL2Xg",
+      "name": "sepo-preview",
+      "description": "Trigger Sepo preview",
+      "color": "5319e7"
+    }
+  ],
+  "mergedAt": "2026-12-03T02:32:45Z",
+  "number": 101,
+  "reviewDecision": "",
+  "reviews": [],
+  "state": "MERGED",
+  "title": "Add Episode 9 (Tianshi Li & Yanzhe Zhang)",
+  "updatedAt": "2026-12-03T02:32:45Z",
+  "url": "https://github.com/augmented-mind/augmented-mind.github.io/pull/101"
+}
