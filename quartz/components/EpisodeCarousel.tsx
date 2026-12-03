@@ -60,7 +60,9 @@ export default ((userOpts?: Partial<Options>) => {
               // The guest name is pinned to the card's bottom-right, beside the title's second
               // line. The title always reserves two lines and fills line one before wrapping
               // (see .card-title in the stylesheet), so current titles end before the name;
-              // a much longer title could still reach it.
+              // a much longer title could still reach it. `cardTitle` sets a shorter card-only
+              // title for those cases; the episode page keeps the full `title`.
+              const cardTitle = (page.frontmatter?.cardTitle as string | undefined) ?? title
               const titleLetterSpacing = page.frontmatter?.titleLetterSpacing as string | undefined
 
               // Always jump to the internal episode page when the card is clicked
@@ -97,10 +99,12 @@ export default ((userOpts?: Partial<Options>) => {
                       class="card-title"
                       style={titleLetterSpacing ? { letterSpacing: titleLetterSpacing } : undefined}
                     >
-                      {title}
+                      {cardTitle}
                     </h4>
                     {opts.showTags && tags.length > 0 && (
-                      <span class="episode-guest">{tags[0].replace(/-/g, " ")}</span>
+                      <span class="episode-guest">
+                        {tags.map((tag) => tag.replace(/-/g, " ")).join(" & ")}
+                      </span>
                     )}
                   </div>
                 </a>
