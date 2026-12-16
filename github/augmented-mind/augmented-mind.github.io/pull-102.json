@@ -1,0 +1,60 @@
+{
+  "author": {
+    "id": "MDQ6VXNlcjIyNTEyODI1",
+    "is_bot": false,
+    "login": "lolipopshock",
+    "name": "Shannon Shen"
+  },
+  "baseRefName": "main",
+  "body": "Adds `content/episodes/ep10.md` and `EP10-cover.png`.\n\n- Description, timestamps and references copied from the Anchor RSS item (published 2026-12-16).\n- Guest tags: Chris Manning, Jaime Teevan, Hamed Nilforoshan.\n\nOpen items:\n- No `youtubeUrl` yet (couldn't find the video); add it to get the embed, and the card will then link out like other episodes.\n- Cover art shows an `EP07` label; to be re-exported and replaced.\n- Not build-tested locally (node_modules not installed); rely on CI/preview.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+  "closedAt": "2026-12-16T17:19:19Z",
+  "comments": [
+    {
+      "id": "IC_kwDOQ106188AAAABz63SIQ",
+      "author": {
+        "login": "github-actions"
+      },
+      "authorAssociation": "NONE",
+      "body": "Sepo preview: https://augmented-mind-augmented-mind-pr-102-493d5b.sepo.site",
+      "createdAt": "2026-12-16T17:12:34Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/augmented-mind/augmented-mind.github.io/pull/102#issuecomment-7779242529",
+      "viewerDidAuthor": false
+    }
+  ],
+  "createdAt": "2026-12-16T17:05:22Z",
+  "files": [
+    {
+      "path": "content/episodes/ep10.md",
+      "additions": 47,
+      "deletions": 0,
+      "changeType": "ADDED"
+    },
+    {
+      "path": "quartz/static/covers/EP10-cover.png",
+      "additions": 0,
+      "deletions": 0,
+      "changeType": "ADDED"
+    }
+  ],
+  "headRefName": "episode-10-year-end-special",
+  "labels": [
+    {
+      "id": "LA_kwDOQ106188AAAACmwL2Xg",
+      "name": "sepo-preview",
+      "description": "Trigger Sepo preview",
+      "color": "5319e7"
+    }
+  ],
+  "mergedAt": "2026-12-16T17:19:19Z",
+  "number": 102,
+  "reviewDecision": "",
+  "reviews": [],
+  "state": "MERGED",
+  "title": "Add EP10: 2026 Year End Special Episode",
+  "updatedAt": "2026-12-16T17:19:19Z",
+  "url": "https://github.com/augmented-mind/augmented-mind.github.io/pull/102"
+}
