@@ -1,0 +1,31 @@
+{
+  "author": {
+    "id": "MDQ6VXNlcjIyNTEyODI1",
+    "is_bot": false,
+    "login": "lolipopshock",
+    "name": "Shannon Shen"
+  },
+  "baseRefName": "main",
+  "body": "Replaces EP10-cover.png with the re-exported thumbnail that shows the correct EP10 label (previously EP07). Image only.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+  "closedAt": "2026-12-16T22:11:31Z",
+  "comments": [],
+  "createdAt": "2026-12-16T22:10:59Z",
+  "files": [
+    {
+      "path": "quartz/static/covers/EP10-cover.png",
+      "additions": 0,
+      "deletions": 0,
+      "changeType": "MODIFIED"
+    }
+  ],
+  "headRefName": "ep10-cover-fix",
+  "labels": [],
+  "mergedAt": "2026-12-16T22:11:31Z",
+  "number": 103,
+  "reviewDecision": "",
+  "reviews": [],
+  "state": "MERGED",
+  "title": "EP10: corrected cover (EP10 label)",
+  "updatedAt": "2026-12-16T22:11:31Z",
+  "url": "https://github.com/augmented-mind/augmented-mind.github.io/pull/103"
+}
